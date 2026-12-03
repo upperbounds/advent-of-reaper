@@ -8,6 +8,14 @@ The first experiment traced a MIDI take through u-he Diva to the master and thro
 
 The reusable tool from Day 1 reads the active REAPER project, including unsaved changes. It reports selected tracks and items, track FX, exposed effect settings, and downstream routing through sends, folders, and the master.
 
+## Day 2: Compare reverb at matched loudness
+
+We used the same Diva MIDI phrase and turned ReaVerb's Dry control down to −∞ on a project copy. The Diva track still went straight to the master, while the return contributed only reverb.
+
+Both six-second previews measured −26.0 LUFS over the first two seconds after matching. The version with reverb was attenuated by 8.6 dB across the whole preview, including the four seconds after the MIDI item ends.
+
+Open `Day 2.RPP` to audition the two aligned renders. Track A is dry and starts unmuted; mute A and unmute B to hear Diva with ReaVerb. The project uses the included WAVs in `day-2-media/` and does not require Diva to play them back.
+
 ## Run the inspection
 
 Requires macOS, Python 3, and REAPER installed at `/Applications/REAPER.app`. Open a project in REAPER, then run:
