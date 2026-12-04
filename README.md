@@ -16,6 +16,12 @@ Both six-second previews measured −26.0 LUFS over the first two seconds after 
 
 Open `Day 2.RPP` to audition the two aligned renders. Track A is dry and starts unmuted; mute A and unmute B to hear Diva with ReaVerb. The project uses the included WAVs in `day-2-media/` and does not require Diva to play them back.
 
+## Day 3: Record and loop audio from another app
+
+On macOS, we routed Spotify's stereo output through BlackHole into an armed REAPER track and recorded it. We left REAPER's input monitoring off because we could already hear Spotify through the Mac's Multi-Output Device.
+
+We also practiced using markers to find points in the recording and regions to label whole passages. To replay a passage, double-click its region in the ruler, then turn on **Repeat** in the transport. If loop points and the time selection are unlinked, set the loop points to the region's bounds as well.
+
 ## Run the inspection
 
 Requires macOS, Python 3, and REAPER installed at `/Applications/REAPER.app`. Open a project in REAPER, then run:
